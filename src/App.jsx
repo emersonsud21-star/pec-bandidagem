@@ -1,6 +1,6 @@
 import { useState, useMemo, useEffect } from "react";
 import deputados from "./deputados";
-import Header from "./components/Header";
+import Header from "./components/Header.jsx";
 import DeputadoCard from "./components/DeputadoCard";
 import SearchFilters from "./components/SearchFilters";
 import DeputadoModal from "./components/DeputadoModal";
